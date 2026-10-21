@@ -15,8 +15,6 @@ Senior individual contributor across **cloud architecture**, **distributed syste
 
 Master of Applied Science in Computer Science · **University of Pennsylvania**
 
-Master of Science in Business Analytics and Artificial Intelligence · **The University of Texas at Austin**
-
 Patent holder · AWS Certified Solutions Architect · AWS Certified Data Engineer
 
 ---
