@@ -4,8 +4,6 @@
 
 **Senior Data & Applied Scientist**
 
-[LinkedIn](https://www.linkedin.com/in/shuhenglonghorn/) · [Email](mailto:markusma@alumni.upenn.edu)
-
 </div>
 
 ---
