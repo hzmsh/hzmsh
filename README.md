@@ -3,7 +3,6 @@
 # Shuheng (Markus) Ma
 
 **Senior Data & Applied Scientist**
-
 </div>
 
 ---
